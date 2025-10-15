@@ -1,10 +1,9 @@
 import type {Metadata} from 'next';
 import './globals.css';
-import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'NeonVest',
-  description: 'A modern investment dashboard.',
+  title: 'Equitum',
+  description: 'The power of investing is a privilege everyone can afford and enjoy.',
 };
 
 export default function RootLayout({
@@ -21,7 +20,6 @@ export default function RootLayout({
       </head>
       <body className="font-body antialiased">
         {children}
-        <Toaster />
       </body>
     </html>
   );

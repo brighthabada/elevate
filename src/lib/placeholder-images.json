@@ -1,28 +1,22 @@
 {
   "placeholderImages": [
     {
-      "id": "user-avatar",
-      "description": "User avatar",
-      "imageUrl": "https://picsum.photos/seed/100/100/100",
-      "imageHint": "profile picture"
+      "id": "user-avatar-1",
+      "description": "User avatar 1",
+      "imageUrl": "https://picsum.photos/seed/100/48/48",
+      "imageHint": "woman portrait"
     },
     {
-      "id": "market-news-1",
-      "description": "Market news thumbnail 1",
-      "imageUrl": "https://picsum.photos/seed/101/200/150",
-      "imageHint": "business finance"
+      "id": "user-avatar-2",
+      "description": "User avatar 2",
+      "imageUrl": "https://picsum.photos/seed/101/48/48",
+      "imageHint": "man portrait"
     },
     {
-      "id": "market-news-2",
-      "description": "Market news thumbnail 2",
-      "imageUrl": "https://picsum.photos/seed/102/200/150",
-      "imageHint": "stock market"
-    },
-    {
-      "id": "market-news-3",
-      "description": "Market news thumbnail 3",
-      "imageUrl": "https://picsum.photos/seed/103/200/150",
-      "imageHint": "technology abstract"
+      "id": "user-avatar-3",
+      "description": "User avatar 3",
+      "imageUrl": "https://picsum.photos/seed/102/48/48",
+      "imageHint": "person portrait"
     }
   ]
 }
